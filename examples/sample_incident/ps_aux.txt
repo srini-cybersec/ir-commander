@@ -1,0 +1,4 @@
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.1 168935 11000 ?        Ss   Jun13   0:02 /sbin/init
+root      2400  0.1  0.0   8540  3200 pts/0    S    02:13   0:00 bash -i
+www-data  2402  0.0  0.0   4220  2100 ?        S    02:13   0:00 /tmp/.x/miner --donate 0

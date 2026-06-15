@@ -1,0 +1,3 @@
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:4444            0.0.0.0:*               LISTEN      2400/bash
+tcp        0      0 10.0.0.5:51040          203.0.113.66:443        ESTABLISHED 2402/miner

@@ -1,0 +1,17 @@
+# IR-Commander hardened runtime. Mount evidence read-only at /data.
+#   docker compose run --rm ir-commander triage /data --format sarif
+services:
+  ir-commander:
+    build: .
+    image: ir-commander:latest
+    read_only: true
+    user: "10001:10001"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    network_mode: "none"
+    volumes:
+      - ./evidence:/data:ro
+    tmpfs:
+      - /tmp:size=16m
